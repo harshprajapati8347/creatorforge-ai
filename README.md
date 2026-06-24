@@ -1,6 +1,8 @@
-# YouTube Thumbnail Generator
+# CreatorForge - AI YouTube Thumbnail Generator
 
-A simple AI-powered web app for generating YouTube thumbnails using Google Gemini. Upload a reference image, describe your idea, and generate multiple thumbnail variations in seconds.
+Generate AI-powered YouTube thumbnail concepts using your own Google Gemini API key. Paste a YouTube URL or upload a reference image, describe your idea, and instantly create thumbnail variations.
+
+Privacy-first by design: No database, no user accounts, and no cloud storage. Images, prompts, and settings remain in your browser and are stored locally using LocalStorage. The project runs entirely client-side, giving you full control over your API key and data.
 
 ## Features
 
